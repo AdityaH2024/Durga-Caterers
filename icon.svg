@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="durgaIconTitle">
+  <title id="durgaIconTitle">Durga Caterers emblem</title>
+  <g id="durga-mark" fill="none" stroke="#43302E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Serving dome / decorative arch -->
+    <path id="dome-arch" d="M33 80 C33 46, 45 26, 60 26 C75 26, 87 46, 87 80" />
+    <!-- Thali rim base, scalloped -->
+    <path id="thali-rim" d="M20 80 Q26 87 32 80 Q38 87 44 80 Q50 87 56 80 Q62 87 68 80 Q74 87 80 80 Q86 87 92 80 Q98 87 100 80" />
+    <!-- Lotus petal accents flanking the dome -->
+    <circle id="petal-left" cx="18" cy="58" r="4" fill="#C1DBE8" stroke="none" />
+    <circle id="petal-right" cx="102" cy="58" r="4" fill="#C1DBE8" stroke="none" />
+  </g>
+  <!-- Celebration spark / diya flame at the crown -->
+  <path id="celebration-flame" d="M60 8 C65 15, 68 21, 60 29 C52 21, 55 15, 60 8 Z" fill="#FFF1B5" stroke="none" />
+</svg>
