@@ -1,5 +1,5 @@
 /* ============================================================
-   DURGA CATERERS — customize.js
+   MUGDHA CATERERS — customize.js
    Powers the 3-step Customize Menu builder → WhatsApp message.
    No backend, no pricing, no quotation math.
    ============================================================ */

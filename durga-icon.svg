@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Durga Caterers icon">
+  <title>Durga Caterers — Icon</title>
+  <g id="mark" fill="#3E6383">
+    <path id="petal-left" d="M46,80 Q45.97,55.52 28,40 Q28.03,64.48 46,80 Z" />
+    <path id="petal-right" d="M54,80 Q54.03,55.52 72,40 Q71.97,64.48 54,80 Z" />
+    <path id="petal-center" d="M50,80 Q38,51.5 50,22 Q62,51.5 50,80 Z" />
+    <path id="plate" d="M18,83 Q50,90 82,83" fill="none" stroke="#3E6383" stroke-width="4.4" stroke-linecap="round" />
+  </g>
+</svg>
