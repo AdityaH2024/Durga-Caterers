@@ -102,15 +102,6 @@
     });
   });
 
-  /* ── Menu page category accordion ── */
-  document.querySelectorAll('.menu-cat-head').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var card = this.closest('.menu-cat-card');
-      card.classList.toggle('open');
-      this.setAttribute('aria-expanded', card.classList.contains('open') ? 'true' : 'false');
-    });
-  });
-
   /* ── Back to top ── */
   var backToTop = document.getElementById('backToTop');
   if (backToTop) {
