@@ -497,3 +497,242 @@ p{ margin:0 0 1em; }
 .back-to-top{ position:fixed; right:22px; bottom:90px; width:44px; height:44px; border-radius:50%; background:#fff; border:1px solid var(--border); box-shadow:var(--shadow-sm); display:none; align-items:center; justify-content:center; z-index:140; }
 .back-to-top.show{ display:flex; }
 .back-to-top svg{ width:18px; height:18px; color:var(--blue); }
+
+/* ==========================================================
+   MOBILE UI FIXES - DURGA CATERERS
+   Paste at the END of style.css
+========================================================== */
+
+@media (max-width: 768px) {
+
+    /* ==========================
+       Hero Section
+    ========================== */
+
+    .hero,
+    .page-head,
+    .hero-section {
+        padding-top: 110px !important;
+    }
+
+    .hero-content,
+    .page-head-content {
+        padding-top: 20px !important;
+    }
+
+    /* ==========================
+       Trust Card
+    ========================== */
+
+    .trust-card,
+    .hero-trust-card,
+    .stats-card {
+        padding: 24px !important;
+        border-radius: 24px;
+    }
+
+    /* 2 x 2 Grid */
+
+    .trust-grid,
+    .hero-trust-grid,
+    .stats-grid {
+
+        display: grid !important;
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+
+        align-items: center;
+
+        justify-items: stretch;
+
+        margin-bottom: 24px;
+    }
+
+    .trust-item,
+    .hero-trust-item,
+    .stat-item {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 12px;
+
+        min-width: 0;
+    }
+
+    /* Icon */
+
+    .trust-item i,
+    .trust-item svg,
+    .trust-icon,
+    .hero-trust-item svg,
+    .stat-icon {
+
+        width: 44px !important;
+
+        height: 44px !important;
+
+        flex-shrink: 0;
+    }
+
+    /* Number */
+
+    .trust-item strong,
+    .hero-trust-item strong,
+    .stat-number {
+
+        font-size: 24px !important;
+
+        line-height: 1.1;
+
+        display: block;
+    }
+
+    /* Label */
+
+    .trust-item span,
+    .hero-trust-item span,
+    .stat-label {
+
+        font-size: 14px;
+
+        line-height: 1.4;
+
+        color: #666;
+    }
+
+    /* WhatsApp Button */
+
+    .trust-card .btn,
+    .hero-trust-card .btn {
+
+        width: 100%;
+
+        margin-top: 10px;
+    }
+
+    /* ==========================
+       Floating Buttons
+    ========================== */
+
+    .floating-ctas {
+
+        right: 16px !important;
+
+        bottom: 20px !important;
+
+        gap: 12px !important;
+
+        z-index: 999;
+    }
+
+    .fab {
+
+        width: 58px;
+
+        height: 58px;
+    }
+
+    /* ==========================
+       Hero Buttons
+    ========================== */
+
+    .hero-buttons {
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 14px;
+    }
+
+    .hero-buttons .btn {
+
+        width: 100%;
+    }
+
+    /* ==========================
+       Navigation
+    ========================== */
+
+    .nav {
+
+        padding: 12px 0;
+    }
+
+    .nav-brand img {
+
+        width: 36px;
+
+        height: 36px;
+    }
+
+    .nav-brand strong {
+
+        font-size: 16px;
+    }
+
+    .nav-brand span {
+
+        font-size: 11px;
+    }
+
+}
+
+/* ==========================================================
+   SMALL MOBILE (360px & BELOW)
+========================================================== */
+
+@media (max-width: 400px){
+
+    .trust-grid,
+    .hero-trust-grid,
+    .stats-grid{
+
+        gap:16px;
+    }
+
+    .trust-item,
+    .hero-trust-item,
+    .stat-item{
+
+        gap:10px;
+    }
+
+    .trust-item strong,
+    .hero-trust-item strong,
+    .stat-number{
+
+        font-size:20px !important;
+    }
+
+    .trust-item span,
+    .hero-trust-item span,
+    .stat-label{
+
+        font-size:13px;
+    }
+
+}
+
+@media (max-width:768px){
+
+.hero-actions{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+.hero-actions .btn{
+
+    width:100%;
+}
+
+}
