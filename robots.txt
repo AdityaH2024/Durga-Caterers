@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://durga-caterers.in/sitemap.xml
